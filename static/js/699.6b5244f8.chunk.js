@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkfirstapp=self.webpackChunkfirstapp||[]).push([[699],{699:(s,i,e)=>{e.r(i),e.d(i,{default:()=>c});e(43);var l=e(579);const a=["HTML","CSS","JavaScript","React","Node.js","MySQL","Git"];function c(){return(0,l.jsxs)("section",{id:"skills",className:"section",children:[(0,l.jsx)("h2",{children:"Skills"}),(0,l.jsx)("div",{className:"skills-grid",children:a.map((s,i)=>(0,l.jsx)("span",{className:"skill-box",children:s},i))})]})}}}]);
+//# sourceMappingURL=699.6b5244f8.chunk.js.map

@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkfirstapp=self.webpackChunkfirstapp||[]).push([[210],{210:(e,s,r)=>{r.r(s),r.d(s,{default:()=>l});r(43);var a=r(579);function l(){return(0,a.jsxs)("section",{id:"home",className:"section home",children:[(0,a.jsxs)("h1",{children:["Hello, I'm ",(0,a.jsx)("span",{children:"Trishala Jeswani"})]}),(0,a.jsx)("p",{children:"React Developer | Programmer | Problem Solver"})]})}}}]);
+//# sourceMappingURL=210.1b0f402e.chunk.js.map

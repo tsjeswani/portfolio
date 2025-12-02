@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkfirstapp=self.webpackChunkfirstapp||[]).push([[850],{850:(e,s,r)=>{r.r(s),r.d(s,{default:()=>n});r(43);var a=r(579);function n(){return(0,a.jsxs)("section",{id:"resume",className:"section",children:[(0,a.jsx)("h2",{children:"Resume"}),(0,a.jsx)("a",{href:"/resume.pdf",download:!0,className:"resume-btn",children:"Download Resume"})]})}}}]);
+//# sourceMappingURL=850.d27e7860.chunk.js.map

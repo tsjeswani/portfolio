@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkfirstapp=self.webpackChunkfirstapp||[]).push([[284],{284:(e,s,i)=>{i.r(s),i.d(s,{default:()=>a});i(43);var n=i(579);function a(){return(0,n.jsxs)("section",{id:"about",className:"section",children:[(0,n.jsx)("h2",{children:"About Me"}),(0,n.jsx)("p",{children:"I\u2019m a passionate React developer who loves building interactive UIs, solving problems, and designing clean interfaces."})]})}}}]);
+//# sourceMappingURL=284.ebf0ebc6.chunk.js.map
