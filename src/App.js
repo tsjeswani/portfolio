@@ -1,26 +1,31 @@
-// App.js
-import { useContext } from "react";
-import { ThemeContext } from "./ThemeContext";
-import ThemeButtons from "./ThemeButtons";
-import RecipeBook from "./Recipe/RecipeBook";
-import AllUsersComponent from "./User/AllUsersComponent";
+import React, { Suspense, lazy } from "react";
+import Navbar from "./components/Navbar";
+import Footer from "./components/Footer";
+import "./App.css";
 
+const Home = lazy(() => import("./components/Home"));
+const About = lazy(() => import("./components/About"));
+const Projects = lazy(() => import("./components/Projects"));
+const Skills = lazy(() => import("./components/Skills"));
+const Resume = lazy(() => import("./components/Resume"));
+const Contact = lazy(() => import("./components/Contact"));
 
 function App() {
-  // const { theme } = useContext(ThemeContext);
-
-  // const styles = {
-  //   height: "100vh",
-  //   padding: "20px",
-  //   transition: "0.3s",
-  //   backgroundColor: theme === "light" ? "#ffffff" : "#222",
-  //   color: theme === "light" ? "#000" : "#fff",
-  // };
-
   return (
-    <div>
-      <AllUsersComponent></AllUsersComponent>
-    </div>
+    <>
+      <Navbar />
+
+      <Suspense fallback={<h2 className="loading">Loading...</h2>}>
+        <Home />
+        <About />
+        <Projects />
+        <Skills />
+        <Resume />
+        <Contact />
+      </Suspense>
+
+      <Footer />
+    </>
   );
 }
 

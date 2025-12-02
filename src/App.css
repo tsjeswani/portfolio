@@ -37,7 +37,7 @@
   }
 } */
 
-.navbar {
+/* .navbar {
   background-color: #222;
   padding: 10px;
 }
@@ -56,4 +56,61 @@
 
 .navbar ul li a:hover {
   color: yellow;
+} */
+body {
+  margin: 0;
+  font-family: Arial;
+}
+
+.section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background: black;
+  color: white;
+  position: sticky;
+  top: 0;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+}
+
+.project-grid {
+  display: grid;
+  gap: 20px;
+  padding: 20px;
+}
+
+.skills-grid {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.skill-box {
+  padding: 10px;
+  background: #eee;
+  border-radius: 5px;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: auto;
+  width: 300px;
 }

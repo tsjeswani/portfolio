@@ -1,7 +1,6 @@
 import React, { useState } from "react";
 import { users as usersData } from "./users";
-import SingleUserComponent from "./User/SingleUserComponent";
-
+import SingleUserComponent from "./SingleUserComponent";
 function AllUsersComponent() {
   const [users, setUsers] = useState([]); 
 
